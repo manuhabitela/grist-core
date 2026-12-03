@@ -89,7 +89,7 @@ async function revertMenu() {
 async function clearOptions() {
   await gu.openSectionMenu("sortAndFilter");
   await driver.findWait(".test-section-menu-btn-remove-options", 100).click();
-  await driver.sendKeys(Key.ESCAPE);
+  await gu.closeOpenMenu();
 }
 
 // Check if the Sort menu is in correct state
@@ -108,7 +108,7 @@ async function checkSortMenu(state: "empty" | "modified" | "customized" | "empty
   } else {
     assert.isFalse(await driver.find(".test-section-menu-btn-save").isPresent());
   }
-  const text = await driver.find(".test-section-menu-custom-options").getText();
+  const text = await gu.getVisibleText(await driver.find(".test-section-menu-custom-options"));
   if (state === "empty" || state === "emptyNotSaved") {
     assert.equal(text, "(empty)");
   } else if (state === "modified") {
@@ -122,7 +122,7 @@ async function checkSortMenu(state: "empty" | "modified" | "customized" | "empty
   } else {
     assert.isTrue(await driver.find(".test-section-menu-btn-remove-options").isPresent());
   }
-  await driver.sendKeys(Key.ESCAPE);
+  await gu.closeOpenMenu();
 }
 
 describe("CustomWidgetsConfig", function() {

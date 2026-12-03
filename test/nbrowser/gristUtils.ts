@@ -1774,7 +1774,7 @@ namespace gristUtils {
  * Needs a visible Creator panel.
  */
   export async function moveToVisible(col: string) {
-    const row = await driver.findContent(".test-vfc-hidden-fields .kf_draggable_content", exactMatch(col));
+    const row = await findVisibleContent(".test-vfc-hidden-fields .kf_draggable_content", exactMatch(col));
     await row.mouseMove();
     await row.find(".test-vfc-hide").click();
     await waitForServer();
@@ -1785,7 +1785,7 @@ namespace gristUtils {
  * Needs a visible Creator panel.
  */
   export async function moveToHidden(col: string) {
-    const row = await driver.findContent(".test-vfc-visible-fields .kf_draggable_content", exactMatch(col));
+    const row = await findVisibleContent(".test-vfc-visible-fields .kf_draggable_content", exactMatch(col));
     await row.mouseMove();
     await row.find(".test-vfc-hide").click();
     await waitForServer();
@@ -1803,7 +1803,7 @@ namespace gristUtils {
  */
   export async function toggleVisibleColumn(col: string) {
     await openWidgetPanel("widget");
-    const row = await driver.findContent(".test-vfc-visible-field", exactMatch(col));
+    const row = await findVisibleContent(".test-vfc-visible-field", exactMatch(col));
     await row.find("input").click();
   }
 
@@ -1812,7 +1812,7 @@ namespace gristUtils {
  */
   export async function toggleHiddenColumn(col: string) {
     await openWidgetPanel("widget");
-    const row = await driver.findContent(".test-vfc-hidden-field", exactMatch(col));
+    const row = await findVisibleContent(".test-vfc-hidden-field", exactMatch(col));
     await row.find("input").click();
   }
 
@@ -1821,7 +1821,7 @@ namespace gristUtils {
  */
   export async function getVisibleColumns() {
     return await driver.findAll(".test-vfc-visible-field", async (row) => {
-      return row.getText();
+      return getVisibleText(row);
     });
   }
 
@@ -1830,7 +1830,7 @@ namespace gristUtils {
  */
   export async function getHiddenColumns() {
     return await driver.findAll(".test-vfc-hidden-field", async (row) => {
-      return row.getText();
+      return getVisibleText(row);
     });
   }
 

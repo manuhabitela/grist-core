@@ -319,7 +319,8 @@
         "Last updated:": "Dernière mise à jour :",
         "Reject": "Refuser",
         "Widget": "Widget",
-        "Change custom widget": "Changer la vue personnalisée"
+        "Change custom widget": "Changer la vue personnalisée",
+        "Remove": "Supprimer"
     },
     "DataTables": {
         "Raw Data Tables": "Données sources",
@@ -564,7 +565,10 @@
         "Set trigger formula": "Définir une formule d’initialisation",
         "Make into data column": "Transformer en colonne de données",
         "TRIGGER FORMULA": "FORMULE D'INITIALISATION",
-        "DESCRIPTION": "DESCRIPTION"
+        "DESCRIPTION": "DESCRIPTION",
+        "Keep label and ID in sync": "Garder le libellé et l'ID synchronisés",
+        "Column ID": "ID de la colonne",
+        "Column label": "Libellé de la colonne"
     },
     "FieldMenus": {
         "Using common settings": "Utilisation des paramètres communs",
@@ -888,6 +892,7 @@
         "DATA TABLE NAME": "NOM DE LA TABLE",
         "WIDGET TITLE": "TITRE DE LA VUE",
         "Change widget": "Modifier la vue",
+        "Close tool panel": "Fermer le panneau d'outil",
         "Theme": "Thème",
         "Row style": "Aspect de la ligne",
         "CHART TYPE": "TYPE DE GRAPHIQUE",
@@ -926,7 +931,11 @@
         "Submit": "Valider",
         "Thank you! Your response has been recorded.": "Nous vous remercions. Votre réponse a été enregistrée.",
         "Chart options": "Options du graphique",
-        "You may use {{placeholder}} placeholder for the ID of the added record.": "Vous pouvez utiliser {{placeholder}} pour l'ID de l'enregistrement ajouté."
+        "You may use {{placeholder}} placeholder for the ID of the added record.": "Vous pouvez utiliser {{placeholder}} pour l'ID de l'enregistrement ajouté.",
+        "Align center": "Aligner au centre",
+        "Align left": "Aligner à gauche",
+        "Align right": "Aligner à droite",
+        "Close panel": "Fermer le panneau"
     },
     "RowContextMenu": {
         "Insert row": "Insérer une ligne",
@@ -1127,7 +1136,9 @@
         "Clear visible columns filter": "Réinitialiser le filtre des colonnes visibles",
         "Filter": "Filtrer",
         "Filter hidden columns": "Filtrer les colonnes cachées",
-        "Filter visible columns": "Filtrer les colonnes visibles"
+        "Filter visible columns": "Filtrer les colonnes visibles",
+        "Hide": "Masquer",
+        "Show": "Montrer"
     },
     "WidgetTitle": {
         "Override widget title": "Renommer la vue",
@@ -3779,9 +3790,5 @@
         "or": "ou",
         "write it yourself": "Rédigez-le vous-même",
         "{{ask}}, or {{write}}": "{{ask}}, ou {{write}}"
-    },
-    "tooltips": {
-        "Close": "Fermer",
-        "Info": "Infos"
     }
 }

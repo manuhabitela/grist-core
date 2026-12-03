@@ -363,7 +363,8 @@
         "Missing description and author information.": "Missing description and author information.",
         "Reject": "Reject",
         "Widget": "Widget",
-        "Change custom widget": "Change custom widget"
+        "Change custom widget": "Change custom widget",
+        "Remove": "Remove"
     },
     "DataTables": {
         "A table that others can sync:": "A table that others can sync:",
@@ -619,7 +620,10 @@
         "Set formula": "Set formula",
         "Set trigger formula": "Set trigger formula",
         "TRIGGER FORMULA": "TRIGGER FORMULA",
-        "DESCRIPTION": "DESCRIPTION"
+        "DESCRIPTION": "DESCRIPTION",
+        "Keep label and ID in sync": "Keep label and ID in sync",
+        "Column ID": "Column ID",
+        "Column label": "Column label"
     },
     "FieldMenus": {
         "Revert to common settings": "Revert to common settings",
@@ -953,6 +957,7 @@
         "Sort & filter": "Sort & filter",
         "TRANSFORM": "TRANSFORM",
         "Theme": "Theme",
+        "Close tool panel": "Close tool panel",
         "WIDGET TITLE": "WIDGET TITLE",
         "Widget": "Widget",
         "You do not have edit access to this document": "You do not have edit access to this document",
@@ -980,7 +985,11 @@
         "Submit": "Submit",
         "Thank you! Your response has been recorded.": "Thank you! Your response has been recorded.",
         "Chart options": "Chart options",
-        "You may use {{placeholder}} placeholder for the ID of the added record.": "You may use {{placeholder}} placeholder for the ID of the added record."
+        "You may use {{placeholder}} placeholder for the ID of the added record.": "You may use {{placeholder}} placeholder for the ID of the added record.",
+        "Align center": "Align center",
+        "Align left": "Align left",
+        "Align right": "Align right",
+        "Close panel": "Close panel"
     },
     "RowContextMenu": {
         "Copy anchor link": "Copy anchor link",
@@ -1187,7 +1196,9 @@
         "Clear visible columns filter": "Clear visible columns filter",
         "Filter": "Filter",
         "Filter hidden columns": "Filter hidden columns",
-        "Filter visible columns": "Filter visible columns"
+        "Filter visible columns": "Filter visible columns",
+        "Hide": "Hide",
+        "Show": "Show"
     },
     "WidgetTitle": {
         "Cancel": "Cancel",
@@ -3767,9 +3778,5 @@
     },
     "errors": {
         "The table '{{tableId}}' is managed by Grist and can't be modified": "The table '{{tableId}}' is managed by Grist and can't be modified"
-    },
-    "tooltips": {
-        "Close": "Close",
-        "Info": "Info"
     }
 }
