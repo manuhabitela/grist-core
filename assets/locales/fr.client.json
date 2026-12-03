@@ -3719,11 +3719,13 @@
         "Templates": "Modèles"
     },
     "startDocGristImport": {
-        "Copy data from another document": "Copier les données depuis un autre document Grist"
+        "Copy data from another document": "Copier les données depuis un autre document Grist",
+        "Close": "Fermer"
     },
     "startHomeGristImport": {
         "Copy data from another document": "Copier les données d'un autre document Grist",
-        "Data can't be copied to the current workspace.": "Impossible de copier les données dans l'espace d'équipe actuel."
+        "Data can't be copied to the current workspace.": "Impossible de copier les données dans l'espace d'équipe actuel.",
+        "Close": "Fermer"
     },
     "TopProblems": {
         "{{count}} problems need attention_one": "{{count}} problème nécessite votre attention",
@@ -3779,9 +3781,5 @@
         "or": "ou",
         "write it yourself": "Rédigez-le vous-même",
         "{{ask}}, or {{write}}": "{{ask}}, ou {{write}}"
-    },
-    "tooltips": {
-        "Close": "Fermer",
-        "Info": "Infos"
     }
 }

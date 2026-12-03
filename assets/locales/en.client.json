@@ -3704,11 +3704,13 @@
         "Templates": "Templates"
     },
     "startDocGristImport": {
-        "Copy data from another document": "Copy data from another document"
+        "Copy data from another document": "Copy data from another document",
+        "Close": "Close"
     },
     "startHomeGristImport": {
         "Copy data from another document": "Copy data from another document",
-        "Data can't be copied to the current workspace.": "Data can't be copied to the current workspace."
+        "Data can't be copied to the current workspace.": "Data can't be copied to the current workspace.",
+        "Close": "Close"
     },
     "TopProblems": {
         "{{count}} problems need attention_one": "{{count}} problem needs attention",
@@ -3767,9 +3769,5 @@
     },
     "errors": {
         "The table '{{tableId}}' is managed by Grist and can't be modified": "The table '{{tableId}}' is managed by Grist and can't be modified"
-    },
-    "tooltips": {
-        "Close": "Close",
-        "Info": "Info"
     }
 }
