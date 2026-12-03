@@ -1730,7 +1730,10 @@
         "Configure notifications": "Configurer les notifications",
         "Invitation emails are not enabled on this installation.": "Les mails d'invitation ne sont pas activés sur cette installation.",
         "Invitation emails are not sent on Grist Community edition.": "Les mails d'invitation ne sont pas envoyés dans la version communautaire de Grist.",
-        "Owner-like data access": "Droits d'accès aux données identiques à ceux du Propriétaire du document"
+        "Owner-like data access": "Droits d'accès aux données identiques à ceux du Propriétaire du document",
+        "Remove": "Supprimer",
+        "Undo": "Annuler",
+        "Role": "Rôle"
     },
     "SearchModel": {
         "Search all tables": "Rechercher toutes les tables",
@@ -3779,9 +3782,5 @@
         "or": "ou",
         "write it yourself": "Rédigez-le vous-même",
         "{{ask}}, or {{write}}": "{{ask}}, ou {{write}}"
-    },
-    "tooltips": {
-        "Close": "Fermer",
-        "Info": "Infos"
     }
 }

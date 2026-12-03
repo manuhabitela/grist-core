@@ -1738,7 +1738,10 @@
         "Configure notifications": "Configure notifications",
         "Invitation emails are not enabled on this installation.": "Invitation emails are not enabled on this installation.",
         "Invitation emails are not sent on Grist Community edition.": "Invitation emails are not sent on Grist Community edition.",
-        "Owner-like data access": "Owner-like data access"
+        "Owner-like data access": "Owner-like data access",
+        "Remove": "Remove",
+        "Undo": "Undo",
+        "Role": "Role"
     },
     "SearchModel": {
         "Search all pages": "Search all pages",
@@ -3767,9 +3770,5 @@
     },
     "errors": {
         "The table '{{tableId}}' is managed by Grist and can't be modified": "The table '{{tableId}}' is managed by Grist and can't be modified"
-    },
-    "tooltips": {
-        "Close": "Close",
-        "Info": "Info"
     }
 }
