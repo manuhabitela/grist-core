@@ -1136,7 +1136,8 @@
         "WIDGET TITLE": "TITRE DE LA VUE",
         "Save": "Enregistrer",
         "Cancel": "Annuler",
-        "WIDGET DESCRIPTION": "DESCRIPTION DE LA VUE"
+        "WIDGET DESCRIPTION": "DESCRIPTION DE LA VUE",
+        "Edit widget title": "Modifier le titre de la vue"
     },
     "breadcrumbs": {
         "You may make edits, but they will create a new copy and will\nnot affect the original document.": "Vous pouvez faire des modifications, mais une nouvelle copie\n sera créée et ces modifications n’affecteront pas le document original.",
@@ -3779,9 +3780,5 @@
         "or": "ou",
         "write it yourself": "Rédigez-le vous-même",
         "{{ask}}, or {{write}}": "{{ask}}, ou {{write}}"
-    },
-    "tooltips": {
-        "Close": "Fermer",
-        "Info": "Infos"
     }
 }

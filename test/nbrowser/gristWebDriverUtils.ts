@@ -447,7 +447,8 @@ export class GristWebDriverUtils {
 
     const sectionElem = section ? await this.getSection(section) : await this.driver.findWait(".active_section", 4000);
     const colIndexes = await Promise.all(cols.map(async col => typeof col === "number" ? col :
-      await sectionElem.findContentWait(".column_name", this.exactMatch(col), 1000).index()));
+      await sectionElem.findContentWait(".column_name .test-column-title-text", this.exactMatch(col), 1000)
+        .findClosest(".column_name").index()));
 
     // Take each cell from the row that shows its number. Reading the row numbers and the cells in
     // separate passes, and lining the two up by position, gives a cell from a layout that is gone
@@ -506,8 +507,11 @@ export class GristWebDriverUtils {
    */
   public getSection(sectionOrTitle: string | WebElement): WebElement | WebElementPromise {
     if (typeof sectionOrTitle !== "string") { return sectionOrTitle; }
-    return this.driver.findContent(`.test-viewsection-title`, new RegExp("^" + escapeRegExp(sectionOrTitle) + "$", "i"))
-      .findClosest(".viewsection_content");
+    // Scope to view-section titles: Raw Data list rows also use .test-widget-title-visible-text.
+    return this.driver.findContent(
+      `.test-viewsection-title .test-widget-title-visible-text`,
+      new RegExp("^" + escapeRegExp(sectionOrTitle) + "$", "i"),
+    ).findClosest(".viewsection_content");
   }
 
   /**
@@ -530,10 +534,16 @@ export class GristWebDriverUtils {
         title = new RegExp("^" + escapeRegExp(title) + "$", "i");
       }
       // .test-viewsection is a special 1px width element added for tests only.
-      await this.driver.findContent(`.test-viewsection-title`, title).find(".test-viewsection-blank").click();
+      await this.driver.findContent(
+        `.test-viewsection-title .test-widget-title-visible-text`,
+        title,
+      ).findClosest(".test-viewsection-title").find(".test-viewsection-blank").click();
     } catch (e) {
       // We might be in mobile view.
-      await this.driver.findContent(`.test-viewsection-title`, title).findClosest(".view_leaf").click();
+      await this.driver.findContent(
+        `.test-viewsection-title .test-widget-title-visible-text`,
+        title,
+      ).findClosest(".view_leaf").click();
     }
   }
 

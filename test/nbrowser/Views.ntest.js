@@ -34,9 +34,10 @@ describe("Views.ntest", function() {
     await assert.hasClass(gridSection, "active_section");
 
     // Check that viewsection titles are correct and editable
-    var recordTitle = recordSection.find(".test-viewsection-title");
+    var recordTitle = recordSection.find(".test-widget-title-visible-text");
     assert.equal(await recordTitle.text(), "TABLE1");
-    await recordTitle.click();
+    await recordSection.click();
+    await assert.hasClass(recordSection, "active_section");
     await gu.renameActiveSection("foo");
     assert.equal(await recordTitle.text(), "foo");
 
@@ -50,7 +51,7 @@ describe("Views.ntest", function() {
   it("should allow creating a view section for a new table", async function() {
     assert.lengthOf(await $(".test-gristdoc .view_leaf").array(), 2);
     await gu.actions.addNewSection("New", "Card List");
-    var newTitle = $(".test-gristdoc .test-viewsection-title").eq(2).wait();
+    var newTitle = $(".test-gristdoc .test-widget-title-visible-text").eq(2).wait();
     assert.equal(await newTitle.text(), "TABLE2 Card List");
   });
 
@@ -115,10 +116,10 @@ describe("Views.ntest", function() {
     // Delete the section
     await gu.deleteWidgetWithData("TABLE4");
     // Assert that the default section (Table1 record) is now active.
-    assert.equal(await $(".active_section > .viewsection_title").text(), "TABLE1");
+    assert.equal(await $(".active_section .test-widget-title-visible-text").text(), "TABLE1");
     // Assert that focus is returned to the deleted section on undo.
     await gu.undo();
-    assert.equal(await $(".active_section > .viewsection_title").text(), "TABLE4");
+    assert.equal(await $(".active_section .test-widget-title-visible-text").text(), "TABLE4");
     // Add a sorted column to the new table. The reported bug shows a symptom of the problem is
     // errors thrown when a sorted column exists in the deleted table.
     await gu.clickCellRC(0, 0);
@@ -134,9 +135,9 @@ describe("Views.ntest", function() {
     await gu.sendActions([["RemoveTable", "Table4"]]);
     await gu.actions.selectTabView("Table1");
     // Assert that the default section (Table1 record) is now active.
-    assert.equal(await $(".active_section > .viewsection_title").text(), "TABLE1");
+    assert.equal(await $(".active_section .test-widget-title-visible-text").text(), "TABLE1");
     // Again, assert that focus is returned to the deleted section on undo.
     await gu.undo();
-    assert.equal(await $(".active_section > .viewsection_title").text(), "TABLE4");
+    assert.equal(await $(".active_section .test-widget-title-visible-text").text(), "TABLE4");
   });
 });

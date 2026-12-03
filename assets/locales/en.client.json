@@ -1197,7 +1197,8 @@
         "Save": "Save",
         "This table is managed by Grist and cannot be modified": "This table is managed by Grist and cannot be modified",
         "WIDGET TITLE": "WIDGET TITLE",
-        "WIDGET DESCRIPTION": "WIDGET DESCRIPTION"
+        "WIDGET DESCRIPTION": "WIDGET DESCRIPTION",
+        "Edit widget title": "Edit widget title"
     },
     "breadcrumbs": {
         "You may make edits, but they will create a new copy and will\nnot affect the original document.": "You may make edits, but they will create a new copy and will\nnot affect the original document.",
@@ -3767,9 +3768,5 @@
     },
     "errors": {
         "The table '{{tableId}}' is managed by Grist and can't be modified": "The table '{{tableId}}' is managed by Grist and can't be modified"
-    },
-    "tooltips": {
-        "Close": "Close",
-        "Info": "Info"
     }
 }

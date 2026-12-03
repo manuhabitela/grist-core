@@ -373,7 +373,7 @@ namespace gristUtils {
 
   export async function expandSection(title?: string) {
     const select = title ?
-      driver.findContent(`.test-viewsection-title`, exactMatch(title)).findClosest(".viewsection_title") :
+      driver.findContent(`.test-widget-title-visible-text`, exactMatch(title)).findClosest(".viewsection_title") :
       driver.find(".active_section");
     await select.find(".test-section-menu-expandSection").click();
     await driver.findWait(".test-viewLayout-overlay .test-close-button", 500);
@@ -606,7 +606,7 @@ namespace gristUtils {
 
   export async function getColumnNames() {
     const section = await driver.findWait(".active_section", 4000);
-    return (await section.findAll(".column_name", el => el.getText()))
+    return (await section.findAll(".column_name", el => getVisibleText(el)))
       .filter(name => name !== "+");
   }
 
@@ -1912,7 +1912,7 @@ namespace gristUtils {
   }
 
   export async function getActiveRawTableName() {
-    return await driver.findWait(".test-raw-data-overlay .test-viewsection-title", 100).getText();
+    return await driver.findWait(".test-raw-data-overlay .test-widget-title-visible-text", 100).getText();
   }
 
   export function getSearchInput() {
@@ -3736,20 +3736,24 @@ namespace gristUtils {
   }
 
   export async function getActiveSectionTitle(timeout?: number) {
-    return await driver.findWait(".active_section .test-viewsection-title", timeout ?? 0).getText();
+    return await getVisibleText(
+      await driver.findWait(".active_section .test-viewsection-title", timeout ?? 0),
+    );
   }
 
   export async function getSectionTitle(timeout?: number) {
-    return await driver.findWait(".test-viewsection-title", timeout ?? 0).getText();
+    return await getVisibleText(
+      await driver.findWait(".test-viewsection-title", timeout ?? 0),
+    );
   }
 
   export async function getSectionTitles() {
-    return await driver.findAll(".test-viewsection-title", el => el.getText());
+    return await driver.findAll(".test-viewsection-title", el => getVisibleText(el));
   }
 
   export async function renameSection(sectionTitle: string, name: string) {
-    const renameWidget = driver.findContent(`.test-viewsection-title`, sectionTitle);
-    await renameWidget.find(".test-widget-title-text").click();
+    const renameWidget = driver.findContent(`.test-widget-title-visible-text`, sectionTitle);
+    await renameWidget.click();
     await doRenameSection(name);
   }
 
@@ -3758,7 +3762,7 @@ namespace gristUtils {
     await doRenameSection(name);
     if (name) {
       await waitToPass(async () => {
-        const title = await driver.find(".active_section .test-viewsection-title").getText();
+        const title = await driver.find(".active_section .test-widget-title-visible-text").getText();
         assert.equal(title.trim(), name);
       }, 1000);
     }
@@ -3766,10 +3770,10 @@ namespace gristUtils {
 
   async function doRenameSection(name: string) {
     await driver.findWait(".test-widget-title-popup", 1000);
-    // Keys sent before the focus has left the app are lost. See addNewTable.
-    await waitAppFocus(false);
-    const input = driver.find(".test-widget-title-section-name-input");
+    const input = await driver.findWait(".test-widget-title-section-name-input", 1000);
+    // Click to take focus (FocusLayer onActivate can race with a disabled table-name field).
     await input.click();
+    await waitForEditorFocus(".test-widget-title-section-name-input");
     await selectAll();
     await input.sendKeys(name || Key.DELETE, Key.ENTER);
     // The popup closes on a timer and saves as it closes.
@@ -3781,7 +3785,7 @@ namespace gristUtils {
  * Renames active data table using widget title popup (from active section).
  */
   export async function renameActiveTable(name: string) {
-    await driver.find(".active_section .test-viewsection-title .test-widget-title-text").click();
+    await driver.find(".active_section .test-widget-title-visible-text").click();
     await driver.findWait(".test-widget-title-popup", 1000);
     // Keys sent before the focus has left the app are lost. See addNewTable.
     await waitAppFocus(false);

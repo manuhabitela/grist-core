@@ -133,7 +133,7 @@ describe("ColumnOps.ntest", function() {
 
     // Refresh the page and check that the rename sticks.
     await driver.navigate().refresh();
-    assert.equal(await $(".active_section .test-viewsection-title").wait().text(), "CITY");
+    assert.equal(await $(".active_section .test-widget-title-visible-text").wait().text(), "CITY");
     await gu.waitForServer(5000);
     await gu.clickCellRC(1, 4);
     await shouldHaveColumnHeader("Renamed");
@@ -179,7 +179,7 @@ describe("ColumnOps.ntest", function() {
     await gu.waitForServer();
     await shouldHaveColumnHeader("A");
     await gu.clickColumnMenuItem("A", "Rename column");
-    await gu.getOpenEditingLabel(await gu.getColumnHeader("A")).sendKeys("C", $.TAB);
+    await gu.getOpenEditingLabel(await gu.getColumnHeader("A")).sendKeys("C", $.ENTER);
     await gu.waitForServer();
     await shouldHaveColumnHeader("C");
   });
