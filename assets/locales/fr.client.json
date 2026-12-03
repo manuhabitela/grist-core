@@ -1748,7 +1748,8 @@
     },
     "FloatingPopup": {
         "Maximize": "Maximiser",
-        "Minimize": "Minimiser"
+        "Minimize": "Minimiser",
+        "Close": "Fermer"
     },
     "WelcomeSitePicker": {
         "Welcome back": "Bon retour parmi nous",
@@ -2149,7 +2150,9 @@
         "End tutorial": "Fin du tutoriel",
         "Do you want to restart the tutorial? All progress will be lost.": "Voulez-vous recommencer le tutoriel ? Tous les progrès seront perdus.",
         "Previous": "Précédent",
-        "Finish": "Finir"
+        "Finish": "Finir",
+        "Close": "Fermer",
+        "{{- slideTitle}} (step {{n}}/{{total}})": "{{- slideTitle}} (étape {{n}}/{{total}})"
     },
     "OnboardingCards": {
         "Complete our basics tutorial": "Complétez notre tutoriel des bases",
@@ -3779,9 +3782,5 @@
         "or": "ou",
         "write it yourself": "Rédigez-le vous-même",
         "{{ask}}, or {{write}}": "{{ask}}, ou {{write}}"
-    },
-    "tooltips": {
-        "Close": "Fermer",
-        "Info": "Infos"
     }
 }

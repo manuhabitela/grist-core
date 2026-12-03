@@ -1793,7 +1793,8 @@
     },
     "FloatingPopup": {
         "Maximize": "Maximize",
-        "Minimize": "Minimize"
+        "Minimize": "Minimize",
+        "Close": "Close"
     },
     "CardContextMenu": {
         "Copy anchor link": "Copy anchor link",
@@ -2183,7 +2184,9 @@
         "Finish": "Finish",
         "Next": "Next",
         "Previous": "Previous",
-        "Restart": "Restart"
+        "Restart": "Restart",
+        "Close": "Close",
+        "{{- slideTitle}} (step {{n}}/{{total}})": "{{- slideTitle}} (step {{n}}/{{total}})"
     },
     "OnboardingCards": {
         "3 minute video tour": "3 minute video tour",
@@ -3767,9 +3770,5 @@
     },
     "errors": {
         "The table '{{tableId}}' is managed by Grist and can't be modified": "The table '{{tableId}}' is managed by Grist and can't be modified"
-    },
-    "tooltips": {
-        "Close": "Close",
-        "Info": "Info"
     }
 }
