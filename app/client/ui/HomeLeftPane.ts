@@ -31,6 +31,7 @@ import { newDocMethods } from "app/client/ui/NewDocMethods";
 import { createVideoTourToolsButton } from "app/client/ui/OpenVideoTour";
 import { transientInput } from "app/client/ui/transientInput";
 import { createVersionFooter } from "app/client/ui/VersionFooter";
+import { regionLabelledBy } from "app/client/ui2018/a11yLabels";
 import { testId, theme } from "app/client/ui2018/cssVars";
 import { icon } from "app/client/ui2018/icons";
 import {
@@ -89,7 +90,7 @@ export function createHomeLeftPane(leftPanelOpen: Observable<boolean>, home: Hom
         ),
       ),
       dom("nav",
-        { "aria-labelledby": "grist-workspaces-heading" },
+        regionLabelledBy(use => use(home.singleWorkspace) ? undefined : "grist-workspaces-heading"),
         kbJumperAnchor,
         fixOutlineOverflow,
         dom.forEach(home.workspaces, (ws) => {
@@ -107,7 +108,7 @@ export function createHomeLeftPane(leftPanelOpen: Observable<boolean>, home: Hom
             cssPageEntry.cls("-selected", use => use(home.currentWSId) === ws.id),
             cssPageLinkContainer(cssPageIcon("Folder"),
               stretchedLink(
-                cssLinkText(workspaceName(home.app, ws)),
+                cssLinkText(workspaceName(home.app, ws), testId("dm-workspace-name")),
                 urlState().setLinkUrl({ ws: ws.id }),
               ),
               dom.hide(isRenaming),
@@ -149,7 +150,7 @@ export function createHomeLeftPane(leftPanelOpen: Observable<boolean>, home: Hom
         ),
       )),
       cssHomeTools(
-        { "aria-labelledby": "grist-resources-heading" },
+        regionLabelledBy("grist-resources-heading"),
         kbJumperAnchor,
         fixOutlineOverflow,
         cssSectionHeader(

@@ -28,6 +28,7 @@ import {
   cssSplitPageEntry,
   cssTools,
 } from "app/client/ui/LeftPanelCommon";
+import { iconLabel, regionLabelledBy } from "app/client/ui2018/a11yLabels";
 import { theme } from "app/client/ui2018/cssVars";
 import { icon } from "app/client/ui2018/icons";
 import { confirmModal } from "app/client/ui2018/modals";
@@ -62,7 +63,7 @@ export function tools(owner: Disposable, gristDoc: GristDoc, leftPanelOpen: Obse
   owner.autoDispose(gristDoc.docModel.rules.tableData.tableActionEmitter.addListener(updateCanViewAccessRules));
   updateCanViewAccessRules();
   return cssTools(
-    { "aria-labelledby": "grist-tools-heading" },
+    regionLabelledBy("grist-tools-heading"),
     kbJumperAnchor,
     fixOutlineOverflow,
     cssTools.cls("-collapsed", use => !use(leftPanelOpen)),
@@ -165,7 +166,7 @@ export function tools(owner: Disposable, gristDoc: GristDoc, leftPanelOpen: Obse
             { href: ex.tutorialUrl, target: "_blank" },
           ),
           cssExampleCardOpener(
-            { "aria-label": t("Preview the tutorial") },
+            iconLabel(t("Preview the tutorial")),
             icon("TypeDetails"),
             testId("welcome-opener"),
             automaticHelpTool(
@@ -190,7 +191,7 @@ export function tools(owner: Disposable, gristDoc: GristDoc, leftPanelOpen: Obse
         ),
         !isDocOwner ? null : cssPageEntrySmall(
           cssPageButton(cssPageIcon("Remove"),
-            { "aria-label": t("Delete document tour") },
+            iconLabel(t("Delete document tour")),
             dom.on("click", () => confirmModal(t("Delete document tour?"), t("Delete"), () =>
               gristDoc.docData.sendAction(["RemoveTable", "GristDocTour"])),
             ),

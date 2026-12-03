@@ -134,7 +134,9 @@
         "Site settings": "Site settings",
         "Account settings": "Account settings",
         "Audit Logs": "Audit Logs",
-        "New": "New"
+        "New": "New",
+        "User account menu - {{userInitials}}": "User account menu - {{userInitials}}",
+        "User account menu": "User account menu"
     },
     "ViewAsDropdown": {
         "View as": "View as",
@@ -184,7 +186,10 @@
         "Grist Templates": "Grist Templates",
         "Billing account": "Billing account",
         "Manage team": "Manage team",
-        "{{- organizationName }} - Back to home": "{{- organizationName }} - Back to home"
+        "{{- organizationName }} - Back to home": "{{- organizationName }} - Back to home",
+        "{{- organizationName }} - Switch site": "{{- organizationName }} - Switch site",
+        "Back to home": "Back to home",
+        "Switch site": "Switch site"
     },
     "AppModel": {
         "This team site is suspended. Documents can be read, but not modified.": "This team site is suspended. Documents can be read, but not modified."
@@ -307,7 +312,13 @@
         "default": "default",
         "fill": "fill",
         "none": "none",
-        "text": "text"
+        "text": "text",
+        "Bold": "Bold",
+        "Clear color": "Clear color",
+        "Italic": "Italic",
+        "Strikethrough": "Strikethrough",
+        "Underline": "Underline",
+        "Use default color": "Use default color"
     },
     "ColumnFilterMenu": {
         "All": "All",
@@ -398,7 +409,8 @@
         "Open snapshot": "Open snapshot",
         "Snapshots": "Snapshots",
         "Snapshots are unavailable.": "Snapshots are unavailable.",
-        "Only owners have access to snapshots for documents with access rules.": "Only owners have access to snapshots for documents with access rules."
+        "Only owners have access to snapshots for documents with access rules.": "Only owners have access to snapshots for documents with access rules.",
+        "Snapshot menu": "Snapshot menu"
     },
     "DocMenu": {
         "(The organization needs a paid plan)": "(The organization needs a paid plan)",
@@ -633,11 +645,17 @@
         "Pin filter - {{- columnName}} column (current: unpinned)": "Pin filter - {{- columnName}} column (current: unpinned)",
         "Unpin filter - {{- columnName}} column (current: pinned)": "Unpin filter - {{- columnName}} column (current: pinned)",
         "remove filter - {{- columnName}} column": "remove filter - {{- columnName}} column",
-        "{{- columnName }} column filters": "{{- columnName }} column filters"
+        "{{- columnName }} column filters": "{{- columnName }} column filters",
+        "Pin": "Pin",
+        "Remove": "Remove",
+        "Unpin": "Unpin",
+        "Filter": "Filter"
     },
     "FilterBar": {
         "SearchColumns": "Search columns",
-        "Search Columns": "Search Columns"
+        "Search Columns": "Search Columns",
+        "Add filter": "Add filter",
+        "Filter": "Filter"
     },
     "GridOptions": {
         "Grid Options": "Grid Options",
@@ -646,7 +664,9 @@
         "Vertical gridlines": "Vertical gridlines",
         "Zebra stripes": "Zebra stripes",
         "row IDs": "row IDs",
-        "row numbers": "row numbers"
+        "row numbers": "row numbers",
+        "Show row IDs": "Show row IDs",
+        "Show row numbers": "Show row numbers"
     },
     "GridViewMenus": {
         "Add column": "Add column",
@@ -868,17 +888,21 @@
         "Upgrade Plan": "Upgrade Plan",
         "Manage billing": "Manage billing",
         "How you could gain access": "How you could gain access",
-        "What's blocking you": "What's blocking you"
+        "What's blocking you": "What's blocking you",
+        "Dismiss": "Dismiss",
+        "Close": "Close"
     },
     "OnBoardingPopups": {
         "Finish": "Finish",
         "Next": "Next",
-        "Previous": "Previous"
+        "Previous": "Previous",
+        "Close": "Close"
     },
     "OpenVideoTour": {
         "Grist Video Tour": "Grist Video Tour",
         "Video Tour": "Video Tour",
-        "YouTube video player": "YouTube video player"
+        "YouTube video player": "YouTube video player",
+        "Close": "Close"
     },
     "PageWidgetPicker": {
         "Add to page": "Add to page",
@@ -893,7 +917,8 @@
         "Use up and down arrow keys to move through options. Press Enter and Esc to move between steps.": "Use up and down arrow keys to move through options. Press Enter and Esc to move between steps.",
         "Create your own": "Create your own",
         "More": "More",
-        "NEW": "NEW"
+        "NEW": "NEW",
+        "Grouped by": "Grouped by"
     },
     "Pages": {
         "Delete": "Delete",
@@ -925,7 +950,8 @@
     },
     "RefSelect": {
         "Add column": "Add column",
-        "No columns to add": "No columns to add"
+        "No columns to add": "No columns to add",
+        "Remove": "Remove"
     },
     "RightPanel": {
         "CHART TYPE": "CHART TYPE",
@@ -1047,7 +1073,9 @@
         "Sort in descending order (current: ascending)": "Sort in descending order (current: ascending)",
         "Sort options - {{- columnName }} column": "Sort options - {{- columnName }} column",
         "{{- columnName }} column": "{{- columnName }} column",
-        "Empty values first": "Empty values first"
+        "Empty values first": "Empty values first",
+        "Remove": "Remove",
+        "Sort options": "Sort options"
     },
     "SortFilterConfig": {
         "Filter": "FILTER",
@@ -1085,6 +1113,7 @@
         "Suggestions": "Suggestions"
     },
     "TopBar": {
+        "Comments": "Comments",
         "Manage team": "Manage team",
         "Redo": "Redo",
         "Undo": "Undo"
@@ -1170,7 +1199,13 @@
         "Save": "Save",
         "Update Sort&Filter settings": "Update Sort&Filter settings",
         "Sort and filter": "Sort and filter",
-        "Calendar view": "Calendar view"
+        "Calendar view": "Calendar view",
+        "Remove custom options": "Remove custom options",
+        "Context menu - {{title}} widget": "Context menu - {{title}} widget",
+        "Context menu": "Context menu",
+        "Expand section": "Expand section",
+        "Revert sort & filter settings": "Revert sort & filter settings",
+        "Save sort & filter settings": "Save sort & filter settings"
     },
     "VisibleFieldsConfig": {
         "Cannot drop items into Hidden Fields": "Cannot drop items into Hidden Fields",
@@ -1208,7 +1243,11 @@
         "unsaved": "unsaved",
         "You may make edits,\nbut they will not affect the original document.\nYou can propose them as suggestions.": "You may make edits,\nbut they will not affect the original document.\nYou can propose them as suggestions.",
         "editing": "editing",
-        "suggesting": "suggesting"
+        "suggesting": "suggesting",
+        "Exit recovery mode": "Exit recovery mode",
+        "Breadcrumbs": "Breadcrumbs",
+        "Document name": "Document name",
+        "Page name": "Page name"
     },
     "duplicatePage": {
         "Duplicate page {{pageName}}": "Duplicate page {{pageName}}",
@@ -1285,7 +1324,8 @@
         "Got it": "Got it",
         "Don't show again": "Don't show again",
         "TIP": "TIP",
-        "Confirm": "Confirm"
+        "Confirm": "Confirm",
+        "Close": "Close"
     },
     "pages": {
         "Duplicate page": "Duplicate page",
@@ -1317,7 +1357,8 @@
         "Lines": "Lines",
         "Multi line": "Multi line",
         "Single line": "Single line",
-        "Maximum characters": "Maximum characters"
+        "Maximum characters": "Maximum characters",
+        "Wrap text": "Wrap text"
     },
     "ACLUsers": {
         "Example Users": "Example Users",
@@ -1367,7 +1408,8 @@
         "IF...": "IF...",
         "Row Style": "Row Style",
         "{{tableId}} - Conditional Style": "{{tableId}} - Conditional Style",
-        "{{tableId}}.{{actualColId}} - Conditional Style": "{{tableId}}.{{actualColId}} - Conditional Style"
+        "{{tableId}}.{{actualColId}} - Conditional Style": "{{tableId}}.{{actualColId}} - Conditional Style",
+        "Remove": "Remove"
     },
     "CurrencyPicker": {
         "Invalid currency": "Invalid currency"
@@ -1579,7 +1621,9 @@
         "Main content": "Main content",
         "Main navigation and document settings (left panel)": "Main navigation and document settings (left panel)",
         "Close navigation panel (left panel)": "Close navigation panel (left panel)",
-        "Open navigation panel (left panel)": "Open navigation panel (left panel)"
+        "Open navigation panel (left panel)": "Open navigation panel (left panel)",
+        "Close navigation panel": "Close navigation panel",
+        "Open navigation panel": "Open navigation panel"
     },
     "ColumnTitle": {
         "Add description": "Add description",
@@ -1665,7 +1709,10 @@
         "upgrade your plan": "upgrade your plan",
         "For more help with formulas, check out our {{functionList}} and {{formulaCheatSheet}}, or visit our {{community}} for more help.": "For more help with formulas, check out our {{functionList}} and {{formulaCheatSheet}}, or visit our {{community}} for more help.",
         "When you talk to me, your questions and your document structure (visible in {{codeView}}) are sent to OpenAI. {{learnMore}}.": "When you talk to me, your questions and your document structure (visible in {{codeView}}) are sent to OpenAI. {{learnMore}}.",
-        "Talk to me like a person. No need to specify tables and column names. For example, you can ask \"Please calculate the total invoice amount.\"": "Talk to me like a person. No need to specify tables and column names. For example, you can ask \"Please calculate the total invoice amount.\""
+        "Talk to me like a person. No need to specify tables and column names. For example, you can ask \"Please calculate the total invoice amount.\"": "Talk to me like a person. No need to specify tables and column names. For example, you can ask \"Please calculate the total invoice amount.\"",
+        "Collapse": "Collapse",
+        "Expand": "Expand",
+        "Options": "Options"
     },
     "GridView": {
         "Click to insert": "Click to insert",
@@ -1786,7 +1833,9 @@
         "No data": "No data",
         "No row selected in {{title}}": "No row selected in {{title}}",
         "Not all data is shown": "Not all data is shown",
-        "{{title}} widget header": "{{title}} widget header"
+        "{{title}} widget header": "{{title}} widget header",
+        "Context menu - {{title}} widget": "Context menu - {{title}} widget",
+        "Context menu": "Context menu"
     },
     "FloatingEditor": {
         "Collapse Editor": "Collapse Editor"
@@ -1817,7 +1866,8 @@
         "Grist 101": "Grist 101",
         "Schedule call": "Schedule call",
         "You may also check out our introductory webinar, {{ourWeeklyWebinars}}, designed to help new users                navigate the fundamentals of Grist.": "You may also check out our introductory webinar, {{ourWeeklyWebinars}}, designed to help new users                navigate the fundamentals of Grist.",
-        "You may also check out our introductory webinar, {{ourWeeklyWebinars}}, designed to help new users navigate the fundamentals of Grist.": "You may also check out our introductory webinar, {{ourWeeklyWebinars}}, designed to help new users navigate the fundamentals of Grist."
+        "You may also check out our introductory webinar, {{ourWeeklyWebinars}}, designed to help new users navigate the fundamentals of Grist.": "You may also check out our introductory webinar, {{ourWeeklyWebinars}}, designed to help new users navigate the fundamentals of Grist.",
+        "Close": "Close"
     },
     "FormView": {
         "Publish": "Publish",
@@ -1959,7 +2009,8 @@
         "Team site created": "Team site created",
         "Team url": "Team url",
         "Work as a Team": "Work as a Team",
-        "Billing is not supported in grist-core": "Billing is not supported in grist-core"
+        "Billing is not supported in grist-core": "Billing is not supported in grist-core",
+        "Close": "Close"
     },
     "AdminPanel": {
         "Admin Panel": "Admin Panel",
@@ -2218,7 +2269,8 @@
         "Other": "Other",
         "Product Development": "Product Development",
         "Research": "Research",
-        "Sales": "Sales"
+        "Sales": "Sales",
+        "Close": "Close"
     },
     "ToggleEnterpriseWidget": {
         "An activation key is used to run Grist Enterprise after a trial period\nof 30 days has expired. Get an activation key by [signing up for Grist\nEnterprise]({{signupLink}}). You do not need an activation key to run\nGrist Core.\n\nLearn more in our [Help Center]({{helpCenter}}).": "An activation key is used to run Grist Enterprise after a trial period\nof 30 days has expired. Get an activation key by [signing up for Grist\nEnterprise]({{signupLink}}). You do not need an activation key to run\nGrist Core.\n\nLearn more in our [Help Center]({{helpCenter}}).",
@@ -2263,7 +2315,8 @@
         "Delete data and this widget.": "Delete data and this widget.",
         "Keep data and delete widget. Table will remain available in {{rawDataLink}}": "Keep data and delete widget. Table will remain available in {{rawDataLink}}",
         "Table {{tableName}} will no longer be visible": "Table {{tableName}} will no longer be visible",
-        "Raw Data page": "Raw Data page"
+        "Raw Data page": "Raw Data page",
+        "Close": "Close"
     },
     "AdminPanelName": {
         "Admin Panel": "Admin Panel"
@@ -2340,7 +2393,8 @@
         "Support Grist": "Support Grist",
         "Thank you! Your trust and support is greatly appreciated. Opt out any time from the {{link}} in the user menu.": "Thank you! Your trust and support is greatly appreciated. Opt out any time from the {{link}} in the user menu.",
         "Opt in to telemetry to help us understand how the product is used, so that we can prioritize future improvements.": "Opt in to telemetry to help us understand how the product is used, so that we can prioritize future improvements.",
-        "We only collect usage statistics, as detailed in our {{helpCenterLink}}, never document contents. Opt out any time from the {{supportGristLink}} in the user menu.": "We only collect usage statistics, as detailed in our {{helpCenterLink}}, never document contents. Opt out any time from the {{supportGristLink}} in the user menu."
+        "We only collect usage statistics, as detailed in our {{helpCenterLink}}, never document contents. Opt out any time from the {{supportGristLink}} in the user menu.": "We only collect usage statistics, as detailed in our {{helpCenterLink}}, never document contents. Opt out any time from the {{supportGristLink}} in the user menu.",
+        "Dismiss": "Dismiss"
     },
     "buildReassignModal": {
         "Cancel": "Cancel",
@@ -2372,7 +2426,8 @@
         "Start streaming": "Start streaming",
         "Token": "Token",
         "URL": "URL",
-        "Set up streaming of audit events from Grist to an external security information and event management (SIEM) system like Splunk. {{learnMoreLink}}.": "Set up streaming of audit events from Grist to an external security information and event management (SIEM) system like Splunk. {{learnMoreLink}}."
+        "Set up streaming of audit events from Grist to an external security information and event management (SIEM) system like Splunk. {{learnMoreLink}}.": "Set up streaming of audit events from Grist to an external security information and event management (SIEM) system like Splunk. {{learnMoreLink}}.",
+        "Destination options": "Destination options"
     },
     "AuditLogsPage": {
         "Audit Logs": "Audit Logs",
@@ -2473,7 +2528,9 @@
         "upgrade your plan": "upgrade your plan",
         "The conversation has become too long and I can no longer respond effectively. Please {{startANewChatButton}} to continue receiving assistance.": "The conversation has become too long and I can no longer respond effectively. Please {{startANewChatButton}} to continue receiving assistance.",
         "The session has become too long and I can no longer respond effectively. Please {{startANewSessionButton}} to continue receiving assistance.": "The session has become too long and I can no longer respond effectively. Please {{startANewSessionButton}} to continue receiving assistance.",
-        "start a new session": "start a new session"
+        "start a new session": "start a new session",
+        "Cancel": "Cancel",
+        "Send message": "Send message"
     },
     "apiconsole": {
         "Are you sure you want to delete the following?": "Are you sure you want to delete the following?",
@@ -2985,7 +3042,10 @@
         "{{name}} requires an activation key": "{{name}} requires an activation key"
     },
     "DetailView": {
-        "This row is unavailable or does not exist": "This row is unavailable or does not exist"
+        "This row is unavailable or does not exist": "This row is unavailable or does not exist",
+        "Add record": "Add record",
+        "Next record": "Next record",
+        "Previous record": "Previous record"
     },
     "GetGristComProvider": {
         "**Sign in with getgrist.com** allows users on your Grist server to sign in using their account on getgrist.com, the cloud version of Grist managed by Grist Labs.": "**Sign in with getgrist.com** allows users on your Grist server to sign in using their account on getgrist.com, the cloud version of Grist managed by Grist Labs.",
@@ -3484,7 +3544,11 @@
         "You've asked for this.": "You've asked for this.",
         "{{count}} people have asked for this._one": "{{count}} people have asked for this.",
         "{{count}} people have asked for this._other": "{{count}} people have asked for this.",
-        "{{done}} of {{total}} steps": "{{done}} of {{total}} steps"
+        "{{done}} of {{total}} steps": "{{done}} of {{total}} steps",
+        "Done": "Done",
+        "Not done": "Not done",
+        "Not ready": "Not ready",
+        "Ready": "Ready"
     },
     "SetupSteps": {
         "AI Assistant": "AI Assistant",
@@ -3647,7 +3711,8 @@
         "Deregister this server?": "Deregister this server?",
         "Options for {{workerId}}": "Options for {{workerId}}",
         "This frees the documents held by {{workerId}} so other servers can serve them. Do this only if you've confirmed that server is gone for good.": "This frees the documents held by {{workerId}} so other servers can serve them. Do this only if you've confirmed that server is gone for good.",
-        "{{workerId}} is still reporting that it is running. Deregister it only if you know it is gone.": "{{workerId}} is still reporting that it is running. Deregister it only if you know it is gone."
+        "{{workerId}} is still reporting that it is running. Deregister it only if you know it is gone.": "{{workerId}} is still reporting that it is running. Deregister it only if you know it is gone.",
+        "Options": "Options"
     },
     "GristImportEntryPoints": {
         "Copy data from another document": "Copy data from another document"
@@ -3771,5 +3836,28 @@
     "tooltips": {
         "Close": "Close",
         "Info": "Info"
+    },
+    "Banner": {
+        "Dismiss": "Dismiss",
+        "Expand": "Expand",
+        "Collapse": "Collapse"
+    },
+    "MultiSelector": {
+        "Remove": "Remove"
+    },
+    "RecordCardPopup": {
+        "Close": "Close"
+    },
+    "ExampleCard": {
+        "Close": "Close"
+    },
+    "BillingLogoEditor": {
+        "Close": "Close",
+        "Select logo": "Select logo"
+    },
+    "buttonSelect": {
+        "Align center": "Align center",
+        "Align left": "Align left",
+        "Align right": "Align right"
     }
 }
