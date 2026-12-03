@@ -391,7 +391,9 @@
         "personal site": "espace personnel",
         "Grid view": "Vue icônes",
         "List view": "Vue liste",
-        "Documents": "Documents"
+        "Documents": "Documents",
+        "Context menu - {{- documentName }}": "menu contextuel - {{- documentName }}",
+        "Context menu": "menu contextuel"
     },
     "DocPageModel": {
         "Error accessing document": "Erreur lors de l'accès au document",
@@ -708,7 +710,10 @@
         "To use Grist, please either sign up or sign in.": "Pour utiliser Grist, connectez-vous ou créez-vous un compte.",
         "Learn more in our {{helpCenterLink}}.": "Pour en savoir plus, consultez notre {{helpCenterLink}}.",
         "Only show documents": "Afficher des documents seulement",
-        "Create a document": "Créer un document"
+        "Welcome menu": "Menu d'accueil",
+        "Create a document": "Créer un document",
+        "Context menu": "menu contextuel",
+        "Context menu - Homepage": "menu contextuel - Page d'accueil"
     },
     "HomeLeftPane": {
         "All documents": "Tous les documents",
@@ -2379,7 +2384,8 @@
         "context menu - {{- documentName }}": "menu contextuel - {{- documentName }}",
         "Documents list": "Liste des documents",
         "Download document...": "Télécharger le document...",
-        "Deleted {{at}}": "Supprimé {{at}}"
+        "Deleted {{at}}": "Supprimé {{at}}",
+        "Public": "Public"
     },
     "RenameDocModal": {
         "Icon": "Icône",
@@ -3780,8 +3786,8 @@
         "write it yourself": "Rédigez-le vous-même",
         "{{ask}}, or {{write}}": "{{ask}}, ou {{write}}"
     },
-    "tooltips": {
-        "Close": "Fermer",
-        "Info": "Infos"
+    "PinnedDocs": {
+        "Context menu - {{- documentName }}": "menu contextuel - {{- documentName }}",
+        "Context menu": "menu contextuel"
     }
 }

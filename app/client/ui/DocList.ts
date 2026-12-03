@@ -24,6 +24,7 @@ import { icon as cssIcon } from "app/client/ui2018/icons";
 import { menu, menuIcon, menuItem, select } from "app/client/ui2018/menus";
 import { confirmModal, saveModal } from "app/client/ui2018/modals";
 import { stretchedLink } from "app/client/ui2018/stretchedLink";
+import { iconLabel } from "app/client/ui2018/a11yLabels";
 import { buildTabs, TabProps } from "app/client/ui2018/tabs";
 import { unstyledButton, unstyledH2, unstyledUl } from "app/client/ui2018/unstyled";
 import { visuallyHidden } from "app/client/ui2018/visuallyHidden";
@@ -186,12 +187,14 @@ export class DocList extends Disposable {
                           index % 10 === 0 || index === docs.length - 1 ? kbJumperAnchor : null,
                         ),
                         cssDocBadges(
-                          doc.isPinned ?
-                            cssPinIcon("Pin2", testId("doc-pinned")) :
-                            null,
-                          doc.public ?
-                            cssWorldIcon("World", testId("doc-public")) :
-                            null,
+                          doc.isPinned ? unstyledButton(
+                            cssPinIcon("Pin2", testId("doc-pinned")),
+                            iconLabel(t("Pinned"), { instantTooltip: true }),
+                          ) : null,
+                          doc.public ? unstyledButton(
+                            cssWorldIcon("World", testId("doc-public")),
+                            iconLabel(t("Public"), { instantTooltip: true }),
+                          ) : null,
                         ),
                       ),
                     ),

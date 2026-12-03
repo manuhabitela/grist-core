@@ -446,7 +446,9 @@
         "Create my first document": "Create my first document",
         "You have read-only access to this site. Currently there are no documents.": "You have read-only access to this site. Currently there are no documents.",
         "personal site": "personal site",
-        "Documents": "Documents"
+        "Documents": "Documents",
+        "Context menu - {{- documentName }}": "Context menu - {{- documentName }}",
+        "Context menu": "Context menu"
     },
     "DocPageModel": {
         "Add empty table": "Add empty table",
@@ -762,7 +764,10 @@
         "Visit our {{link}} to learn more about Grist.": "Visit our {{link}} to learn more about Grist.",
         "Learn more in our {{helpCenterLink}}.": "Learn more in our {{helpCenterLink}}.",
         "Only show documents": "Only show documents",
-        "Create a document": "Create a document"
+        "Welcome menu": "Welcome menu",
+        "Create a document": "Create a document",
+        "Context menu": "Context menu",
+        "Context menu - Homepage": "Context menu - Homepage"
     },
     "HomeLeftPane": {
         "Access Details": "Access Details",
@@ -2411,7 +2416,8 @@
         "context menu - {{- documentName }}": "context menu - {{- documentName }}",
         "Documents list": "Documents list",
         "Download document...": "Download document...",
-        "Deleted {{at}}": "Deleted {{at}}"
+        "Deleted {{at}}": "Deleted {{at}}",
+        "Public": "Public"
     },
     "RenameDocModal": {
         "Choose color": "Choose color",
@@ -3768,8 +3774,8 @@
     "errors": {
         "The table '{{tableId}}' is managed by Grist and can't be modified": "The table '{{tableId}}' is managed by Grist and can't be modified"
     },
-    "tooltips": {
-        "Close": "Close",
-        "Info": "Info"
+    "PinnedDocs": {
+        "Context menu - {{- documentName }}": "Context menu - {{- documentName }}",
+        "Context menu": "Context menu"
     }
 }
