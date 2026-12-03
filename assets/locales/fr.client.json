@@ -79,7 +79,11 @@
         "This options should be off if Editors' access is to be limited. ": "Cette option ne devrait pas être activée si les accès des Éditeurs doivent être limités. ",
         "Allow Editors to edit structure (e.g. modify and delete tables and columns, and edit formulas, pages, widgets, and settings).  Important: if checked, Editors may be able to bypass table and column access rules, and to read and change all data!": "Autoriser les Éditeurs à modifier la structure (ex. modifier et supprimer des tables et des colonnes, et modifier les formules, les pages, les vues et les paramètres).  Important : si cette option est cochée, les Éditeurs peuvent contourner les Permissions Avancées sur les tables et les colonnes, et lire et modifier toutes les données !",
         "Dismiss.": "Ignorer.",
-        "This option should be off unless you trust Editors as you would Owners on this document. ": "Cette option doit rester désactivée, sauf si vous faites autant confiance aux Éditeurs qu'aux Propriétaires sur ce document. "
+        "This option should be off unless you trust Editors as you would Owners on this document. ": "Cette option doit rester désactivée, sauf si vous faites autant confiance aux Éditeurs qu'aux Propriétaires sur ce document. ",
+        "Add a condition": "Ajouter une condition",
+        "Context menu": "menu contextuel",
+        "Message": "Message",
+        "Remove": "Supprimer"
     },
     "AccountPage": {
         "Account settings": "Paramètres du compte",
@@ -3780,8 +3784,7 @@
         "write it yourself": "Rédigez-le vous-même",
         "{{ask}}, or {{write}}": "{{ask}}, ou {{write}}"
     },
-    "tooltips": {
-        "Close": "Fermer",
-        "Info": "Infos"
+    "ACLColumnList": {
+        "Remove column": "Supprimer la colonne"
     }
 }

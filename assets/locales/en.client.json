@@ -78,7 +78,11 @@
         "This options should be off if Editors' access is to be limited. ": "This options should be off if Editors' access is to be limited. ",
         "Allow Editors to edit structure (e.g. modify and delete tables and columns, and edit formulas, pages, widgets, and settings).  Important: if checked, Editors may be able to bypass table and column access rules, and to read and change all data!": "Allow Editors to edit structure (e.g. modify and delete tables and columns, and edit formulas, pages, widgets, and settings).  Important: if checked, Editors may be able to bypass table and column access rules, and to read and change all data!",
         "Dismiss.": "Dismiss.",
-        "This option should be off unless you trust Editors as you would Owners on this document. ": "This option should be off unless you trust Editors as you would Owners on this document. "
+        "This option should be off unless you trust Editors as you would Owners on this document. ": "This option should be off unless you trust Editors as you would Owners on this document. ",
+        "Add a condition": "Add a condition",
+        "Context menu": "Context menu",
+        "Message": "Message",
+        "Remove": "Remove"
     },
     "AccountPage": {
         "API": "API",
@@ -3768,8 +3772,7 @@
     "errors": {
         "The table '{{tableId}}' is managed by Grist and can't be modified": "The table '{{tableId}}' is managed by Grist and can't be modified"
     },
-    "tooltips": {
-        "Close": "Close",
-        "Info": "Info"
+    "ACLColumnList": {
+        "Remove column": "Remove column"
     }
 }
