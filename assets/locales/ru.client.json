@@ -456,7 +456,7 @@
         "Validate Data": "Проверка данных",
         "Settings": "Настройки",
         "API console": "API-консоль",
-        "context menu - Access Rules": "контекстное меню - Правила доступа",
+        "Context menu - Access Rules": "контекстное меню - Правила доступа",
         "Delete document tour": "Удалить тур по документу",
         "Preview the tutorial": "Предварительный просмотр учебника",
         "Proposed changes": "Предлагаемые изменения",
@@ -753,7 +753,7 @@
         "Tutorial": "Обучение",
         "Terms of service": "Условия использования",
         "Grist Resources": "Ресурсы Grist",
-        "context menu - {{- workspaceName }}": "контекстное меню - {{- workspaceName }}",
+        "Context menu - {{- workspaceName }}": "контекстное меню - {{- workspaceName }}",
         "Import from Airtable": "Загрузить из Airtable"
     },
     "GridViewMenus": {
@@ -1333,7 +1333,7 @@
         "Expand {{maybeDefault}}": "Развернуть {{maybeDefault}}",
         "Set default: Collapse": "Установить по умолчанию: Свернуть",
         "Set default: Expand": "Установить по умолчанию: Развернуть",
-        "context menu - {{- pageName }}": "контекстное меню - {{- pageName }}"
+        "Context menu - {{- pageName }}": "контекстное меню - {{- pageName }}"
     },
     "ACLUsers": {
         "Example Users": "Пользователи для примера",
@@ -2255,7 +2255,7 @@
         "Document will be moved to Trash.": "Документ будет перемещен в корзину.",
         "Name": "Наименование",
         "No documents to show.": "Нет документов для отображения.",
-        "context menu - {{- documentName }}": "контекстное меню - {{- documentName }}",
+        "Context menu - {{- documentName }}": "контекстное меню - {{- documentName }}",
         "Documents list": "Список документов",
         "Download document...": "Загрузка документа...",
         "Deleted {{at}}": "Удалено {{at}}"

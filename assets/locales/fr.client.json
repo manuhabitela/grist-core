@@ -727,7 +727,7 @@
         "Tutorial": "Tutoriel",
         "Terms of service": "CGU",
         "Grist Resources": "Ressources Grist",
-        "context menu - {{- workspaceName }}": "menu contextuel - {{- workspaceName }}",
+        "Context menu - {{- workspaceName }}": "menu contextuel - {{- workspaceName }}",
         "Import from Airtable": "Importer depuis Airtable",
         "Airtable": "Airtable",
         "Import from {{importSource}}": "Importer depuis {{importSource}}",
@@ -1023,7 +1023,7 @@
         "Raw data": "Données source",
         "Settings": "Paramètres",
         "API console": "Console de l'API",
-        "context menu - Access Rules": "menu contextuel - Règles d'Accès",
+        "Context menu - Access Rules": "menu contextuel - Règles d'Accès",
         "Delete document tour": "Supprimer la visite de document",
         "Preview the tutorial": "Prévisualiser le tutoriel",
         "Proposed changes": "Suggestions de modifications",
@@ -1251,7 +1251,7 @@
         "Expand {{maybeDefault}}": "Ouvrir {{maybeDefault}}",
         "Set default: Collapse": "Définir par défaut : Fermer",
         "Set default: Expand": "Définir par défaut : Ouvrir",
-        "context menu - {{- pageName }}": "menu contextuel - {{- pageName }}"
+        "Context menu - {{- pageName }}": "menu contextuel - {{- pageName }}"
     },
     "search": {
         "Search in document": "Rechercher dans le document",
@@ -2376,7 +2376,7 @@
         "Requires edit permissions": "Nécessite des autorisations de modification",
         "Move {{name}} to workspace": "Déplacer {{name}} vers le dossier",
         "Workspace": "Dossier",
-        "context menu - {{- documentName }}": "menu contextuel - {{- documentName }}",
+        "Context menu - {{- documentName }}": "menu contextuel - {{- documentName }}",
         "Documents list": "Liste des documents",
         "Download document...": "Télécharger le document...",
         "Deleted {{at}}": "Supprimé {{at}}"
@@ -3779,9 +3779,5 @@
         "or": "ou",
         "write it yourself": "Rédigez-le vous-même",
         "{{ask}}, or {{write}}": "{{ask}}, ou {{write}}"
-    },
-    "tooltips": {
-        "Close": "Fermer",
-        "Info": "Infos"
     }
 }

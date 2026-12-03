@@ -622,7 +622,7 @@
         "Delete {{workspace}} and all included documents?": "{{workspace}} eta barne dituen dokumentu guztiak ezabatu?",
         "Tutorial": "Tutoriala",
         "Grist Resources": "Gristen baliabideak",
-        "context menu - {{- workspaceName }}": "laster-menua - {{- workspaceName }}",
+        "Context menu - {{- workspaceName }}": "laster-menua - {{- workspaceName }}",
         "Import from Airtable": "Inportatu Airtable-tik"
     },
     "LeftPanelCommon": {
@@ -867,7 +867,7 @@
         "Proposed Changes": "Proposatutako aldaketak",
         "Suggest Changes": "Iradokitutako aldaketak",
         "Suggestions": "Iradokizunak",
-        "context menu - Access Rules": "laster-menua - Sarbide arauak",
+        "Context menu - Access Rules": "laster-menua - Sarbide arauak",
         "Proposed changes": "Iradokitutako aldaketak",
         "Suggest changes": "Iradoki aldaketak"
     },
@@ -1058,7 +1058,7 @@
         "Expand {{maybeDefault}}": "Hedatu {{maybeDefault}}",
         "Set default: Collapse": "Ezarri defektuzkoa: Tolestu",
         "Set default: Expand": "Ezarri defektuzkoa: Hedatu",
-        "context menu - {{- pageName }}": "laster-menua - {{- pageName }}"
+        "Context menu - {{- pageName }}": "laster-menua - {{- pageName }}"
     },
     "search": {
         "Find Previous ": "Bilatu aurrekoa ",
@@ -2233,7 +2233,7 @@
         "Documents list": "Dokumentuen zerrenda",
         "Download document...": "Deskargatu dokumentua…",
         "Deleted {{at}}": "{{at}}(e)an ezabatua",
-        "context menu - {{- documentName }}": "laster-menua - {{- documentName }}"
+        "Context menu - {{- documentName }}": "laster-menua - {{- documentName }}"
     },
     "RenameDocModal": {
         "Enter document name": "Sartu dokumentuaren izena",

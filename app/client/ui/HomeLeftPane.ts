@@ -31,6 +31,7 @@ import { newDocMethods } from "app/client/ui/NewDocMethods";
 import { createVideoTourToolsButton } from "app/client/ui/OpenVideoTour";
 import { transientInput } from "app/client/ui/transientInput";
 import { createVersionFooter } from "app/client/ui/VersionFooter";
+import { iconLabel } from "app/client/ui2018/a11yLabels";
 import { testId, theme } from "app/client/ui2018/cssVars";
 import { icon } from "app/client/ui2018/icons";
 import {
@@ -120,7 +121,9 @@ export function createHomeLeftPane(leftPanelOpen: Observable<boolean>, home: Hom
 
                 // Clicks on the menu trigger shouldn't follow the link that it's contained in.
                 dom.on("click", (ev) => { ev.stopPropagation(); ev.preventDefault(); }),
-                { "aria-label": t("context menu - {{- workspaceName }}", { workspaceName: `"${ws.name}"` }) },
+                iconLabel(
+                  t("Context menu - {{- workspaceName }}", { workspaceName: `"${ws.name}"` }),
+                ),
                 testId("dm-workspace-options"),
               ),
               testId("dm-workspace"),

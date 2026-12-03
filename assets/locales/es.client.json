@@ -548,7 +548,7 @@
         "Tutorial": "Tutorial",
         "Terms of service": "Términos del servicio",
         "Grist Resources": "Recursos de Grist",
-        "context menu - {{- workspaceName }}": "menú contextual - {{- workspaceName }}"
+        "Context menu - {{- workspaceName }}": "menú contextual - {{- workspaceName }}"
     },
     "LeftPanelCommon": {
         "Help Center": "Centro de ayuda"
@@ -784,7 +784,7 @@
         "Validate Data": "Validar datos",
         "Settings": "Ajustes",
         "API console": "Consola de la API",
-        "context menu - Access Rules": "menú contextual - Reglas de acceso",
+        "Context menu - Access Rules": "menú contextual - Reglas de acceso",
         "Delete document tour": "Borrar el recorrido del documento",
         "Preview the tutorial": "Vista previa del tutorial"
     },
@@ -1157,7 +1157,7 @@
         "Expand {{maybeDefault}}": "Expandir {{maybeDefault}}",
         "Set default: Collapse": "Establecer predeterminado: Contraer",
         "Set default: Expand": "Establecer predeterminado: Expandir",
-        "context menu - {{- pageName }}": "menú contextual - {{- pageName }}"
+        "Context menu - {{- pageName }}": "menú contextual - {{- pageName }}"
     },
     "search": {
         "Find Next ": "Buscar siguiente ",
@@ -2109,7 +2109,7 @@
         "Unpin": "Liberar",
         "Workspace": "Espacios de trabajo",
         "Manage users": "Gestionar usuarios",
-        "context menu - {{- documentName }}": "menú contextual - {{- documentName }}",
+        "Context menu - {{- documentName }}": "menú contextual - {{- documentName }}",
         "Documents list": "Lista de documentos"
     },
     "RenameDocModal": {

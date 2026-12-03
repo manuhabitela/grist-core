@@ -28,6 +28,7 @@ import {
   cssSplitPageEntry,
   cssTools,
 } from "app/client/ui/LeftPanelCommon";
+import { iconLabel } from "app/client/ui2018/a11yLabels";
 import { theme } from "app/client/ui2018/cssVars";
 import { icon } from "app/client/ui2018/icons";
 import { confirmModal } from "app/client/ui2018/modals";
@@ -92,7 +93,9 @@ export function tools(owner: Disposable, gristDoc: GristDoc, leftPanelOpen: Obse
               placement: "bottom-start",
               parentSelectorToMark: "." + cssPageEntry.className,
             }),
-            { "aria-label": t("context menu - Access Rules") },
+            iconLabel(
+              t("Context menu - Access Rules"),
+            ),
             testId("access-rules-trigger"),
             dom.show(use => use(aclUsers.isInitialized) && _canViewAccessRules),
           ),

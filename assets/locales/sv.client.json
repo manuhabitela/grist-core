@@ -980,7 +980,7 @@
         "Tutorial": "Instruktionsguide",
         "Terms of service": "Användarvillkor",
         "Grist Resources": "Grist resurser",
-        "context menu - {{- workspaceName }}": "snabbmeny - {{- workspaceName }}",
+        "Context menu - {{- workspaceName }}": "snabbmeny - {{- workspaceName }}",
         "Import from Airtable": "Importera från Airtable",
         "Airtable": "Airtable",
         "Import from {{importSource}}": "Importera från {{importSource}}",
@@ -1179,7 +1179,7 @@
         "Validate Data": "Validera data",
         "Settings": "Inställningar",
         "API console": "API-konsol",
-        "context menu - Access Rules": "snabbmeny - Behörighetsregler",
+        "Context menu - Access Rules": "snabbmeny - Behörighetsregler",
         "Delete document tour": "Radera dokumentrundtur",
         "Preview the tutorial": "Förhandsvisa instruktionsguide",
         "Proposed changes": "Föreslagna ändringar",
@@ -1374,7 +1374,7 @@
         "Expand {{maybeDefault}}": "Expandera {{maybeDefault}}",
         "Set default: Collapse": "Välj standard: Komprimera",
         "Set default: Expand": "Välj standard: Expandera",
-        "context menu - {{- pageName }}": "snabbmeny - {{- pageName }}"
+        "Context menu - {{- pageName }}": "snabbmeny - {{- pageName }}"
     },
     "search": {
         "Find Next ": "Hitta nästa ",
@@ -2381,7 +2381,7 @@
         "Sort by name": "Sortera efter namn",
         "Unpin": "Lossa",
         "Workspace": "Arbetsyta",
-        "context menu - {{- documentName }}": "snabbmeny - {{- documentName }}",
+        "Context menu - {{- documentName }}": "snabbmeny - {{- documentName }}",
         "Documents list": "Dokumentlista",
         "Download document...": "Ladda ner dokument...",
         "Deleted {{at}}": "Raderad {{at}}"

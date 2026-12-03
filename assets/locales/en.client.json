@@ -781,7 +781,7 @@
         "Tutorial": "Tutorial",
         "Terms of service": "Terms of service",
         "Grist Resources": "Grist Resources",
-        "context menu - {{- workspaceName }}": "context menu - {{- workspaceName }}",
+        "Context menu - {{- workspaceName }}": "Context menu - {{- workspaceName }}",
         "Import from Airtable": "Import from Airtable",
         "Airtable": "Airtable",
         "Import from {{importSource}}": "Import from {{importSource}}",
@@ -1077,7 +1077,7 @@
         "Validate Data": "Validate Data",
         "Settings": "Settings",
         "API console": "API console",
-        "context menu - Access Rules": "context menu - Access Rules",
+        "Context menu - Access Rules": "Context menu - Access Rules",
         "Delete document tour": "Delete document tour",
         "Preview the tutorial": "Preview the tutorial",
         "Proposed changes": "Proposed changes",
@@ -1297,7 +1297,7 @@
         "Expand {{maybeDefault}}": "Expand {{maybeDefault}}",
         "Set default: Collapse": "Set default: Collapse",
         "Set default: Expand": "Set default: Expand",
-        "context menu - {{- pageName }}": "context menu - {{- pageName }}"
+        "Context menu - {{- pageName }}": "Context menu - {{- pageName }}"
     },
     "search": {
         "Find Next ": "Find Next ",
@@ -2408,7 +2408,7 @@
         "Sort by name": "Sort by name",
         "Unpin": "Unpin",
         "Workspace": "Workspace",
-        "context menu - {{- documentName }}": "context menu - {{- documentName }}",
+        "Context menu - {{- documentName }}": "Context menu - {{- documentName }}",
         "Documents list": "Documents list",
         "Download document...": "Download document...",
         "Deleted {{at}}": "Deleted {{at}}"
@@ -3767,9 +3767,5 @@
     },
     "errors": {
         "The table '{{tableId}}' is managed by Grist and can't be modified": "The table '{{tableId}}' is managed by Grist and can't be modified"
-    },
-    "tooltips": {
-        "Close": "Close",
-        "Info": "Info"
     }
 }

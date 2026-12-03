@@ -466,7 +466,7 @@
         "Tutorial": "教程",
         "Grist Resources": "Grist 资源",
         "Terms of service": "服务条款",
-        "context menu - {{- workspaceName }}": "上下文菜单{{- workspaceName }}",
+        "Context menu - {{- workspaceName }}": "上下文菜单{{- workspaceName }}",
         "Import from Airtable": "从 Airtable 导入"
     },
     "MakeCopyMenu": {
@@ -1149,7 +1149,7 @@
         "Validate Data": "验证数据",
         "Settings": "设置",
         "API console": "API 控制台",
-        "context menu - Access Rules": "上下文菜单 - 访问规则",
+        "Context menu - Access Rules": "上下文菜单 - 访问规则",
         "Delete document tour": "删除文档导览",
         "Preview the tutorial": "预览教程",
         "Proposed changes": "拟议变更",
@@ -1289,7 +1289,7 @@
         "Expand {{maybeDefault}}": "展开{{maybeDefault}}",
         "Set default: Collapse": "设置默认：折叠",
         "Set default: Expand": "设置默认：扩展",
-        "context menu - {{- pageName }}": "上下文菜单{{- pageName }}",
+        "Context menu - {{- pageName }}": "上下文菜单{{- pageName }}",
         "Collapse {{maybeDefault}}": "崩溃{{maybeDefault}}"
     },
     "search": {
@@ -2299,7 +2299,7 @@
         "Sort by name": "按名称排序",
         "Unpin": "取消置顶",
         "Workspace": "工作区",
-        "context menu - {{- documentName }}": "上下文菜单 - {{- documentName }}",
+        "Context menu - {{- documentName }}": "上下文菜单 - {{- documentName }}",
         "Documents list": "文档列表",
         "Download document...": "下载文档...",
         "Deleted {{at}}": "删除于 {{at}}"

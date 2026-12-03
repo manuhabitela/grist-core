@@ -728,7 +728,7 @@
         "Tutorial": "Tutorial",
         "Terms of service": "Termos de serviço",
         "Grist Resources": "Recursos do Grist",
-        "context menu - {{- workspaceName }}": "menu de contexto - {{- workspaceName }}",
+        "Context menu - {{- workspaceName }}": "menu de contexto - {{- workspaceName }}",
         "Import from Airtable": "Importar de Airtable"
     },
     "Importer": {
@@ -1030,7 +1030,7 @@
         "Validate Data": "Validar dados",
         "Settings": "Configurações",
         "API console": "Consola API",
-        "context menu - Access Rules": "Menu de contexto - Regras de acesso",
+        "Context menu - Access Rules": "Menu de contexto - Regras de acesso",
         "Delete document tour": "Excluir o tour do documento",
         "Preview the tutorial": "Visualizar o tutorial",
         "Proposed changes": "Alterações propostas",
@@ -1256,7 +1256,7 @@
         "Expand {{maybeDefault}}": "Expandir {{maybeDefault}}",
         "Set default: Collapse": "Definir padrão: Recolher",
         "Set default: Expand": "Definir padrão: Expandir",
-        "context menu - {{- pageName }}": "menu de contexto - {{- pageName }}"
+        "Context menu - {{- pageName }}": "menu de contexto - {{- pageName }}"
     },
     "search": {
         "Find Next ": "Encontrar Próximo ",
@@ -2312,7 +2312,7 @@
         "Unpin": "Liberar",
         "Manage users": "Gerenciar Usuarios",
         "Move": "Mover",
-        "context menu - {{- documentName }}": "menu de contexto - {{- documentName }}",
+        "Context menu - {{- documentName }}": "menu de contexto - {{- documentName }}",
         "Documents list": "Lista de documentos",
         "Download document...": "Baixar documento...",
         "Deleted {{at}}": "{{at}} excluído"

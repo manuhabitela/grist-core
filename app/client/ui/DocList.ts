@@ -24,6 +24,7 @@ import { icon as cssIcon } from "app/client/ui2018/icons";
 import { menu, menuIcon, menuItem, select } from "app/client/ui2018/menus";
 import { confirmModal, saveModal } from "app/client/ui2018/modals";
 import { stretchedLink } from "app/client/ui2018/stretchedLink";
+import { iconLabel } from "app/client/ui2018/a11yLabels";
 import { buildTabs, TabProps } from "app/client/ui2018/tabs";
 import { unstyledButton, unstyledH2, unstyledUl } from "app/client/ui2018/unstyled";
 import { visuallyHidden } from "app/client/ui2018/visuallyHidden";
@@ -230,7 +231,9 @@ export class DocList extends Disposable {
                         parentSelectorToMark: "." + cssDocRow.className,
                       }),
                       dom.on("click", ev => stopEvent(ev)),
-                      { "aria-label": t("context menu - {{- documentName }}", { documentName: `"${doc.name}"` }) },
+                      iconLabel(
+                        t("Context menu - {{- documentName }}", { documentName: `"${doc.name}"` }),
+                      ),
                       testId("doc-options"),
                     ),
                     contextMenu(() => makeDocOptionsMenu(this._home, doc), {
