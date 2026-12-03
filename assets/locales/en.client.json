@@ -334,7 +334,8 @@
         "Unpin filter": "Unpin filter",
         "All filters": "All filters",
         "Cancel": "Cancel",
-        "Close": "Close"
+        "Close": "Close",
+        "Remove": "Remove"
     },
     "CustomSectionConfig": {
         " (optional)": " (optional)",
@@ -3767,9 +3768,5 @@
     },
     "errors": {
         "The table '{{tableId}}' is managed by Grist and can't be modified": "The table '{{tableId}}' is managed by Grist and can't be modified"
-    },
-    "tooltips": {
-        "Close": "Close",
-        "Info": "Info"
     }
 }

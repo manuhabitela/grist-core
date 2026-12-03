@@ -290,7 +290,8 @@
         "Unpin filter": "Désépingler le filtre",
         "All filters": "Tous les filtres",
         "Cancel": "Annuler",
-        "Close": "Fermer"
+        "Close": "Fermer",
+        "Remove": "Supprimer"
     },
     "CustomSectionConfig": {
         "Add": "Ajouter",
@@ -3779,9 +3780,5 @@
         "or": "ou",
         "write it yourself": "Rédigez-le vous-même",
         "{{ask}}, or {{write}}": "{{ask}}, ou {{write}}"
-    },
-    "tooltips": {
-        "Close": "Fermer",
-        "Info": "Infos"
     }
 }

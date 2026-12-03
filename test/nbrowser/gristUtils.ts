@@ -3335,7 +3335,7 @@ namespace gristUtils {
 
   // Returns a WebElementPromise for the sort row of the given col name.
   export function findSortRow(colName: RegExp | string) {
-    return driver.findContent(".test-sort-config-row", colName);
+    return findVisibleContent(".test-sort-config-row", colName);
   }
 
   export async function getSortColumns() {
@@ -3347,7 +3347,7 @@ namespace gristUtils {
         throw new Error("Sort element is missing direction");
       }
       return {
-        column: await col.getText(),
+        column: await getVisibleText(col),
         dir: match[1],
       };
     });
@@ -3536,8 +3536,7 @@ namespace gristUtils {
  * Opens a filter menu for a column and returns a controller for it.
  */
   export async function openPinnedFilter(col: string) {
-    const filterBar = driver.find(".active_section .test-filter-bar");
-    const pinnedFilter = filterBar.findContent(".test-filter-field", col);
+    const pinnedFilter = findVisibleContent(".active_section .test-filter-bar .test-filter-field", col);
     await pinnedFilter.click();
     await driver.findWait(".test-filter-menu-wrapper", 500);
     return {
@@ -3661,7 +3660,7 @@ namespace gristUtils {
       const button = await el.find(".test-btn");
       const buttonClass = await button.getAttribute("class");
       return {
-        name: await el.getText(),
+        name: await getVisibleText(el),
         isPinned: await el.getCssValue("display") !== "none",
         hasUnsavedChanges: !/\b\w+-grayed\b/.test(buttonClass),
       };
