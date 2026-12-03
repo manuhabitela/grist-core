@@ -388,7 +388,10 @@
         "Syncing": "Syncing",
         "Table ID copied to clipboard": "Table ID copied to clipboard",
         "You do not have edit access to this document": "You do not have edit access to this document",
-        "{{action}} Record Card": "{{action}} Record Card"
+        "{{action}} Record Card": "{{action}} Record Card",
+        "Context menu - {{- tableName }}": "Context menu - {{- tableName }}",
+        "Context menu": "Context menu",
+        "Edit record card - {{- tableName }}": "Edit record card - {{- tableName }}"
     },
     "DocHistory": {
         "Activity": "Activity",
@@ -3768,8 +3771,7 @@
     "errors": {
         "The table '{{tableId}}' is managed by Grist and can't be modified": "The table '{{tableId}}' is managed by Grist and can't be modified"
     },
-    "tooltips": {
-        "Close": "Close",
-        "Info": "Info"
+    "RawDataPage": {
+        "Close": "Close"
     }
 }

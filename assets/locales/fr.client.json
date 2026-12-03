@@ -333,7 +333,10 @@
         "{{action}} Record Card": "{{action}} la vue fiche",
         "Record Card": "Vue fiche",
         "Remove table": "Supprimer la table",
-        "Record Card Disabled": "Vue fiche désactivée"
+        "Record Card Disabled": "Vue fiche désactivée",
+        "Context menu - {{- tableName }}": "menu contextuel - {{- tableName }}",
+        "Context menu": "menu contextuel",
+        "Edit record card - {{- tableName }}": "Modifier la vue fiche - {{- tableName }}"
     },
     "DocHistory": {
         "Activity": "Activité",
@@ -3780,8 +3783,7 @@
         "write it yourself": "Rédigez-le vous-même",
         "{{ask}}, or {{write}}": "{{ask}}, ou {{write}}"
     },
-    "tooltips": {
-        "Close": "Fermer",
-        "Info": "Infos"
+    "RawDataPage": {
+        "Close": "Fermer"
     }
 }
