@@ -1806,7 +1806,9 @@
         "Publishing your form will generate a share link. Anyone with the link can see the empty form and submit a response.": "La publication de votre formulaire générera un lien de partage. Toute personne disposant du lien pourra accéder au formulaire et soumettre une réponse.",
         "Unpublishing the form will disable the share link so that users accessing your form via that link will see an error.": "La dépublication du formulaire désactivera le lien de partage. Les utilisateurs accédant au formulaire via ce lien verront une erreur.",
         "Users are limited to submitting entries (records in your table) and reading pre-set values in designated fields, such as reference and choice columns.": "Les utilisateurs sont limités à la soumission d'entrées (enregistrements dans votre table) et à la lecture de valeurs prédéfinies dans des champs tels que les colonnes de référence et de choix.",
-        "Your form is published. Every change is live and visible to users with access to the form. If you want to make changes in draft, unpublish the form.": "Votre formulaire est publié. Chaque modification est visible par les utilisateurs ayant accès au formulaire. Si vous souhaitez apporter des modifications en \"mode brouillon\", dépubliez le formulaire."
+        "Your form is published. Every change is live and visible to users with access to the form. If you want to make changes in draft, unpublish the form.": "Votre formulaire est publié. Chaque modification est visible par les utilisateurs ayant accès au formulaire. Si vous souhaitez apporter des modifications en \"mode brouillon\", dépubliez le formulaire.",
+        "Close": "Fermer",
+        "Dismiss": "Ignorer"
     },
     "HiddenQuestionConfig": {
         "Hidden fields": "Champs cachés"
@@ -1904,7 +1906,11 @@
         "Hide {{label}}": "Masquer {{label}}",
         "Hide {{label}} (batch mode)": "Masquer {{label}} (mode groupé)",
         "Unmap {{label}}": "Désélectionner {{label}}",
-        "Unmap {{label}} (batch mode)": "Désélectionner {{label}} (mode groupé)"
+        "Unmap {{label}} (batch mode)": "Désélectionner {{label}} (mode groupé)",
+        "Map": "Sélectionner",
+        "Map {{label}}": "Sélectionner {{label}}",
+        "Map {{label}} (batch mode)": "Sélectionner {{label}} (mode groupé)",
+        "Unmap": "Désélectionner"
     },
     "Section": {
         "Insert section above": "Ajouter une section ci-dessus",
@@ -2121,7 +2127,8 @@
         "Clear selection for: {{-inputLabel}}": "Effacer la sélection pour : {{-inputLabel}}",
         "Options for {{-inputLabel}}": "Options pour {{-inputLabel}}",
         "Search options for {{-inputLabel}}": "Rechercher des options pour {{-inputLabel}}",
-        "Are you sure you want to reset your form?": "Êtes-vous sûr·e de vouloir réinitialiser votre formulaire ?"
+        "Are you sure you want to reset your form?": "Êtes-vous sûr·e de vouloir réinitialiser votre formulaire ?",
+        "Clear selection": "Effacer la sélection"
     },
     "widgetTypesMap": {
         "Table": "Table",
@@ -3779,9 +3786,5 @@
         "or": "ou",
         "write it yourself": "Rédigez-le vous-même",
         "{{ask}}, or {{write}}": "{{ask}}, ou {{write}}"
-    },
-    "tooltips": {
-        "Close": "Fermer",
-        "Info": "Infos"
     }
 }

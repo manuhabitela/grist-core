@@ -1844,7 +1844,9 @@
         "Publishing your form will generate a share link. Anyone with the link can see the empty form and submit a response.": "Publishing your form will generate a share link. Anyone with the link can see the empty form and submit a response.",
         "Unpublishing the form will disable the share link so that users accessing your form via that link will see an error.": "Unpublishing the form will disable the share link so that users accessing your form via that link will see an error.",
         "Users are limited to submitting entries (records in your table) and reading pre-set values in designated fields, such as reference and choice columns.": "Users are limited to submitting entries (records in your table) and reading pre-set values in designated fields, such as reference and choice columns.",
-        "Your form is published. Every change is live and visible to users with access to the form. If you want to make changes in draft, unpublish the form.": "Your form is published. Every change is live and visible to users with access to the form. If you want to make changes in draft, unpublish the form."
+        "Your form is published. Every change is live and visible to users with access to the form. If you want to make changes in draft, unpublish the form.": "Your form is published. Every change is live and visible to users with access to the form. If you want to make changes in draft, unpublish the form.",
+        "Close": "Close",
+        "Dismiss": "Dismiss"
     },
     "Editor": {
         "Delete": "Delete"
@@ -1939,7 +1941,11 @@
         "Hide {{label}}": "Hide {{label}}",
         "Hide {{label}} (batch mode)": "Hide {{label}} (batch mode)",
         "Unmap {{label}}": "Unmap {{label}}",
-        "Unmap {{label}} (batch mode)": "Unmap {{label}} (batch mode)"
+        "Unmap {{label}} (batch mode)": "Unmap {{label}} (batch mode)",
+        "Map": "Map",
+        "Map {{label}}": "Map {{label}}",
+        "Map {{label}} (batch mode)": "Map {{label}} (batch mode)",
+        "Unmap": "Unmap"
     },
     "Section": {
         "Insert section above": "Insert section above",
@@ -2155,7 +2161,8 @@
         "Clear selection for: {{-inputLabel}}": "Clear selection for: {{-inputLabel}}",
         "Options for {{-inputLabel}}": "Options for {{-inputLabel}}",
         "Search options for {{-inputLabel}}": "Search options for {{-inputLabel}}",
-        "Are you sure you want to reset your form?": "Are you sure you want to reset your form?"
+        "Are you sure you want to reset your form?": "Are you sure you want to reset your form?",
+        "Clear selection": "Clear selection"
     },
     "widgetTypesMap": {
         "Calendar": "Calendar",
@@ -3767,9 +3774,5 @@
     },
     "errors": {
         "The table '{{tableId}}' is managed by Grist and can't be modified": "The table '{{tableId}}' is managed by Grist and can't be modified"
-    },
-    "tooltips": {
-        "Close": "Close",
-        "Info": "Info"
     }
 }
