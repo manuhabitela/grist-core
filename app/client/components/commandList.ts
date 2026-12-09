@@ -141,6 +141,7 @@ export type CommandName =
   "widgetCreatorSave" |
   "announceCurrentCell" |
   "announceCurrentValue" |
+  "announceCurrentValueSpelled" |
   "announceRowHeader" |
   "announceColumnHeader" |
   "announceWidgetTitle"
@@ -830,6 +831,11 @@ export const groups: CommendGroupDef[] = [{
       name: "announceCurrentValue",
       keys: ["Ctrl+Alt+Shift+V"],
       desc: () => t("In a table or card widget: announce the active cell or field content, without position info"),
+    },
+    {
+      name: "announceCurrentValueSpelled",
+      keys: ["Ctrl+Alt+Shift+S"],
+      desc: () => t("In a table or card widget: spell letter by letter the active cell or field content"),
     },
     {
       name: "announceRowHeader",
